@@ -2,10 +2,11 @@
 //  main.swift
 //  gitler
 //
-//  Created by Assaf Feuerstein on 24/12/2025.
+//  Git Helper for Humans - A TUI tool for beginners
 //
 
 import Foundation
 
-print("Hello, World!")
-
+// Run the application
+let app = GitlerApp()
+app.run()
